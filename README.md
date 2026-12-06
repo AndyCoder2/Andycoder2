@@ -11,7 +11,7 @@
 - 💼 I work in senior operational leadership in the UK public sector. Before that, I was a management consultant supporting SMEs.
 - 💍 I co-run **Circa72**, a handmade silver and gold jewellery business, with my wife Kary. She makes the jewellery, and I help run the business side.
 - ✍️ I'm writing **The Sigma Protocol**, a techno-thriller.
-- 🌱 I'm currently learning **Git, GitHub and Python** by building small tools that solve real problems.
+- 🌱 I'm currently learning **Git, GitHub and Python** by building small tools that solve real problems whilst studying for a degree in Computer Science with the Open University 
 
 ### 🔭 What I'm working on
 - 📈 **etoro_agent**: a Python agent that trades on a demo account, with strict risk controls. It's an experiment in automation and risk management, not a get-rich-quick scheme.
